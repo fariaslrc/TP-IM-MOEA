@@ -36,4 +36,4 @@ Reference for every comparison: F (X1 of phase X on WFG m ≤ 9, X2 of phase Y o
 4. **Attribution of B to continuity:** final_B against final_Brand on DTLZ (signed-rank, 5%). If the control ties, the gain of B comes from cutting edges, not from the continuity test, and the text must say so.
 5. **Reported separately:** DTLZ7 alone, by m and d, and the position against the 15 algorithms on every suite.
 
-*Outcome, recorded after the runs (analysis in `analysis/analyze_ad.py`): no proposal met criteria 1 and 2, so F remains the final model (Table S20 of the supplementary material).*
+*Outcome, recorded after the runs (analysis in `analysis/analyze_ad.py`): no proposal met criteria 1 and 2, so F remains the final model (Table S3 of the supplementary material).*

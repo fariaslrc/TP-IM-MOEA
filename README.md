@@ -43,7 +43,7 @@ TP-IM-MOEA is called like any PlatEMO algorithm:
 platemo('algorithm',@TPIMMOEA,'problem',@WFG4,'M',3,'D',10,'N',50,'maxFE',300);
 ```
 
-Its parameters follow Table S19 of the supplementary material, in this order:
+Its parameters follow Table S2 of the supplementary material, in this order:
 
 | Parameter | Default | Meaning |
 |---|---|---|
@@ -111,17 +111,17 @@ The CSV files in `results/` hold every value reported in the article. The tables
 
 ```bash
 python analysis/make_tables_c.py      # Tables I to III and the WFG, DTLZ, RWMOP, ablation, sensitivity, and many-objective tables of the supplement
-python analysis/posthoc_c.py          # Friedman, Holm, and Vargha-Delaney tests (Table S16)
+python analysis/posthoc_c.py          # Friedman, Holm, and Vargha-Delaney tests (Table S6)
 python analysis/make_table_f.py       # anchor permutation and map topology (Table IV)
-python analysis/make_table_rwnorm.py  # normalization of the hypervolume on RWMOP (Table S17)
-python analysis/analyze_h.py          # budget and population size (Table S18)
+python analysis/make_table_rwnorm.py  # normalization of the hypervolume on RWMOP (Table S5)
+python analysis/analyze_h.py          # budget and population size (Table S19)
 python analysis/plot_conv_c.py        # convergence curves (Fig. S1)
 python analysis/numbers_final.py      # numbers quoted in the text of Section V
 python analysis/analyze_wx.py         # controls of Section V-E: ordering phase, cell read-out, shuffled graph, proximity cell
 python analysis/analyze_z.py          # supporting experiments with F (phase Z) against g15
 ```
 
-The tables are written to `analysis/tables/` and the figure to `analysis/figures/`. From the CSV files of this repository, the 20 generated tables are identical to those of the submitted article. The analyses behind the development history of the final configuration (Table S20) are `analyze_aa.py`, `analyze_ab.py`, `analyze_ac.py`, `analyze_ac5.py`, and `analyze_ad.py`, with the protocols in `docs/`.
+The tables are written to `analysis/tables/` and the figure to `analysis/figures/`. From the CSV files of this repository, the 20 generated tables are identical to those of the submitted article. The analyses behind the development history of the final configuration (Table S3) are `analyze_aa.py`, `analyze_ab.py`, `analyze_ac.py`, `analyze_ac5.py`, and `analyze_ad.py`, with the protocols in `docs/`.
 
 To rebuild the CSV files from new runs, use the MATLAB scripts of `analysis/`: `export_c` (blocks of phases C, D, X, Y, Z, and AB), `export_ac3` (phases AC and AD), `export_te` (timing), `export_f` and `export_xcell` (map topology), `rescore_wfg`, `rescore_rwmop_final` (HV on RWMOP with one normalization that includes F), and `conv_c`. Set the PlatEMO folder first:
 

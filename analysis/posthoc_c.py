@@ -1,4 +1,4 @@
-"""Post-hoc analysis with TP-IM-MOEA as the control (Table S16).
+"""Post-hoc analysis with TP-IM-MOEA as the control (Table S6).
 
 For each scenario (WFG, DTLZ, many objectives, RWMOP): Friedman mean ranks
 on the mean indicator values; Wilcoxon signed-rank test over the instances

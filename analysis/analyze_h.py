@@ -111,7 +111,7 @@ for cfg in ['n030', 'n100']:
         rows.append(f'{k[0]}m{k[1]}:{tg}{r[-1]:.3f}')
     print(f"  {cfg}: {t.count('+')}/{t.count('-')}/{t.count('=')}  mean ratio {np.exp(np.mean(np.log(r))):.3f}  " + ' '.join(rows))
 
-# ---------------------------------------------------------------- Table S18 (budget)
+# ---------------------------------------------------------------- Table S19 (budget)
 TAB = HERE / 'tables'
 TAB.mkdir(exist_ok=True)
 NM = {'OURS': '\\ours', 'PIEA': 'PIEA', 'EGES': 'EGES', 'SSDE': 'SSDE', 'KRVEA': 'K-RVEA$^{\\mathrm{a}}$'}

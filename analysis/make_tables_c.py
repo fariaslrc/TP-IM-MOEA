@@ -213,7 +213,7 @@ L = [HEAD + '\\begin{table}[t]', '\\centering', '\\renewcommand{\\arraystretch}{
      'Algorithm Performs Significantly Better Than, Worse Than, and Similarly to \\ours{} in IGD (Wilcoxon Rank-Sum Test, 0.05 '
      'Significance Level). The Next Columns Give Friedman Mean Ranks (Lower Is Better) in IGD Over the 54 Instances and Over the 27 '
      'Instances With $d=10$, and in IGD$^+$ and IGD$_{50}$ Over the 54 Instances. Time Is the Mean Optimization Time per Run on One Machine. '
-     'Per-Instance Results Are Given in Tables~S2--S6 of the Supplementary Material.}',
+     'Per-Instance Results Are Given in Tables~S7--S11 of the Supplementary Material.}',
      '\\label{tab:wfg_baselines_summary}', '\\footnotesize', '\\begin{tabular}{@{}lcccccc@{}}', '\\toprule',
      '&&\\multicolumn{2}{c}{IGD rank}&IGD$^+$&IGD$_{50}$&\\\\', '\\cmidrule(lr){3-4}',
      'Algorithm & $+/-/=$ & 54 & $d=10$ & rank & rank & Time (s) \\\\', '\\midrule']
@@ -244,7 +244,7 @@ q30p, _ = ranks(CDp, D30, inst30); q3050, _ = ranks(CD50, D30, inst30)
 L = [HEAD + '\\begin{table}[t]', '\\centering', '\\renewcommand{\\arraystretch}{1.12}', '\\setlength{\\tabcolsep}{2.5pt}',
      '\\caption{Summary of the Comparison on the Validation Suite DTLZ1--DTLZ4 and DTLZ7 ($m\\in\\{3,6,9\\}$, $d\\in\\{10,100\\}$, $N=50$, '
      '$FE=300$, 30 Runs). $+/-/=$ and the Ranks Are Defined as in Table~\\ref{tab:wfg_baselines_summary}; IGD Ranks Are Given Over the 30 '
-     'Instances and Separately Over the 15 Instances With $d=10$ and With $d=100$. Per-Instance Results Are Given in Tables~S13--S15 of the '
+     'Instances and Separately Over the 15 Instances With $d=10$ and With $d=100$. Per-Instance Results Are Given in Tables~S12--S14 of the '
      'Supplementary Material.}',
      '\\label{tab:dtlz_summary}', '\\footnotesize', '\\begin{tabular}{@{}lcccccc@{}}', '\\toprule',
      '&&\\multicolumn{3}{c}{IGD rank}&IGD$^+$&IGD$_{50}$\\\\', '\\cmidrule(lr){3-5}',
@@ -320,7 +320,7 @@ rows = [('s00', 'Default', '')] + [
 nrows = [('n030', '$N$', '$30$'), ('n100', '', '$100$')] if have('I1') else []
 best = {i: min(CS[(r[0],) + i].mean() for r in rows + nrows) for i in sinst}
 L = [HEAD, '\\begin{table*}[htbp]', '\\centering', '\\renewcommand{\\arraystretch}{1.15}', '\\setlength{\\tabcolsep}{3pt}',
-     f'\\caption{{Mean {IGDDEF} of \\ours{{}} With One Parameter Varied at a Time Around Its Default Value (Table~S19)'
+     f'\\caption{{Mean {IGDDEF} of \\ours{{}} With One Parameter Varied at a Time Around Its Default Value (Table~S2)'
      + (', and With Population Sizes $N=30$ and $N=100$,' if nrows else '') +
      ' on WFG2, WFG4, WFG6, and WFG9 ($N=50$ Unless Stated, $FE=300$, 30 Runs). The Defaults Are $\\eta_0=0.2$, $F_0=0.5$, $CR_0=0.9$, $K=5$, $k=3$, $\\theta=5$, '
      'and $B_0=10$. The Best Mean Is Highlighted in Gray. $+$, $-$, and $=$ Indicate That a Variant Performs Significantly Better Than, '
@@ -412,7 +412,7 @@ L = [HEAD + '\\begin{table}[t]', '\\centering', '\\renewcommand{\\arraystretch}{
      '\\caption{Summary of the Comparison on RWMOP1--RWMOP35 (HV of the Final $N$ Solutions, 30 Runs). $+/-/=$ Counts the Problems on Which '
      'an Algorithm Performs Significantly Better Than, Worse Than, and Similarly to \\ours{} (Wilcoxon Rank-Sum Test, 0.05 Significance Level); '
      'Rank Is the Friedman Mean Rank (Lower Is Better); Best Counts the Problems on Which an Algorithm Attains the Highest Mean HV. Per-Instance '
-     'Results Are Given in Table~S7 of the Supplementary Material.}', '\\label{tab:rwmop}', '\\begin{tabular}{@{}lccc@{}}', '\\toprule',
+     'Results Are Given in Table~S15 of the Supplementary Material.}', '\\label{tab:rwmop}', '\\begin{tabular}{@{}lccc@{}}', '\\toprule',
      'Algorithm & $+/-/=$ & Rank & Best \\\\', '\\midrule']
 for a in sorted(rcols, key=lambda a: rr[a]):
     L.append(f"{NAMES[a]} & {'---' if a == 'OURS' else wlt(rtags[a])} & {rr[a]:.2f} & {nbest[a]} \\\\")

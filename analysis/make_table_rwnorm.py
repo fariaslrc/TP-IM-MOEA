@@ -1,4 +1,4 @@
-"""Table S17: normalization points of the RWMOP hypervolume (rwmop_norm.csv,
+"""Table S5: normalization points of the RWMOP hypervolume (rwmop_norm.csv,
 written by rescore_rwmop.m). Usage: python make_table_rwnorm.py"""
 from pathlib import Path
 import pandas as pd
