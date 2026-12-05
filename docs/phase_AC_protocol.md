@@ -61,7 +61,7 @@ Criteria:
 - **`gated_mass_repair_global` against `gated_repair_global`:** the same HV rule, and the rate of runs with a feasible final set on RWMOP30 to 35 must not decrease.
 - **Final model:** if both criteria pass, the model is X1 with the ordering gate, the capped mass, and the global repair. If `gated_mass` fails on RWMOP, the capped mass is not included, and the model is X1 with the ordering gate and the global repair.
 
-*Outcome, recorded after AC5 (analysis in `analysis/analyze_ac5.py`): `gated_mass` failed the RWMOP criterion, so the final model is X1 with the ordering gate and the global repair (profile `gated_repair_global`), as reported in Table S20 of the supplementary material.*
+*Outcome, recorded after AC5 (analysis in `analysis/analyze_ac5.py`): `gated_mass` failed the RWMOP criterion, so the final model is X1 with the ordering gate and the global repair (profile `gated_repair_global`), as reported in Table S3 of the supplementary material.*
 
 ---
 
